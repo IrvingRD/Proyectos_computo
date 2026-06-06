@@ -5,3 +5,5 @@ Tal y como es común en Latex, los pdf se encuentran en la carpeta <<build>> cor
 Asimismo, cada carpeta tiene sus correspondientes scripts.
 
 Cabe mencionar que los scripts no están del todo optimizados.
+
+Actualizado al 06-jun-2026
